@@ -6,5 +6,5 @@ setup(
         include_package_data=True,
         version='1.0.0',
         install_requires=['Cython', 'matplotlib', 'opencv-python', 'numpy', 'pillow', 'PyYAML', 'scipy', 'tensorboard',
-                          'torch', 'torchvision', 'tqdm', 'seaborn', 'pandas', 'thop', 'pycocotools']
+                          'torch', 'torchvision', 'tqdm', 'seaborn', 'pandas', 'thop']
        )
